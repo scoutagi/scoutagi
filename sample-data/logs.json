@@ -1,0 +1,16 @@
+{
+  "logs": [
+    {
+      "ts": "2025-09-03T19:37:40Z",
+      "level": "TRADE",
+      "msg": "buy 3.2 SOL @ 0.000512",
+      "tx": "tx1..."
+    },
+    {
+      "ts": "2025-09-03T19:39:10Z",
+      "level": "BUYBACK",
+      "msg": "executed 2.1 SOL from pool \u2192 chart",
+      "tx": "8hsd9f8sd7f..."
+    }
+  ]
+}

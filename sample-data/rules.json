@@ -1,0 +1,7 @@
+{
+  "version": "v1",
+  "entries": "momentum-conditioned",
+  "risk": "capped sizing + trailing de-risk",
+  "fees": "pump.fun v1 \u2192 pool \u2192 incremental buybacks",
+  "discretion": "none"
+}

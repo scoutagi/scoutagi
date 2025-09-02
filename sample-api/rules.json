@@ -1,0 +1,8 @@
+{
+  "version": "v1",
+  "entries": "momentum-conditioned; min-liquidity and spread thresholds",
+  "risk": "capped sizing; trailing de-risk during volatility spikes",
+  "fees": "pump.fun v1 dynamic fees \u2192 pooled; incremental buybacks",
+  "cooldowns": "buyback cooldown 3\u20137m; state change cooldown 30\u201390s",
+  "discretion": "none; no manual overrides"
+}

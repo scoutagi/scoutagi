@@ -1,0 +1,8 @@
+{
+  "contract": "SCOUT1234abcd...",
+  "executor": "Ex3cut0rWal1et...",
+  "fee_pool": "Fe3PoolWal1et...",
+  "ops_cold": "C0ldStorag3Wal1et...",
+  "dev_tokens_locked": true,
+  "mint_renounced": true
+}

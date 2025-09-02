@@ -1,0 +1,144 @@
+{
+  "trades": [
+    {
+      "ts": "2025-09-02T20:48:49Z",
+      "side": "SELL",
+      "size_sol": 2.053,
+      "avg_price": 0.00027,
+      "tx": "DJQfr2m9yNadz7VcdPRZyrhXjC2Ps69PGAj6NELLBMN5CadCGsSXYP5B178wwrSjoznRzrr3bq9nKzmyeuPVRPAd"
+    },
+    {
+      "ts": "2025-09-02T20:51:49Z",
+      "side": "BUY",
+      "size_sol": 0.63,
+      "avg_price": 0.000535,
+      "tx": "1eGzm4CZxS2RC6qp4BU65MwVb5PYgcGjyNVgNdxGsd5bKcmsL6rYMFe5YfJxU1qbxXj385aTyd7E31PPSGv7SNo2"
+    },
+    {
+      "ts": "2025-09-02T20:54:49Z",
+      "side": "BUY",
+      "size_sol": 1.196,
+      "avg_price": 0.000491,
+      "tx": "S69fjoPdq3XK5DbE32xn9Jp7ksPjrG256HK3ndrhYfSggUWZNUmmWwQAvuz5xhECbxdVoPP5ZaC8yEhu4J7sv7Be"
+    },
+    {
+      "ts": "2025-09-02T20:57:49Z",
+      "side": "SELL",
+      "size_sol": 0.885,
+      "avg_price": 0.000213,
+      "tx": "RF4bzHAnQE6dxZcKrM9ADQGrg6Sc3SCBaEUJSkqitPN9mXN6GEWGAZAWKGKK6Nyr4sEqKJh6AMLPH4VEioAUQAGn"
+    },
+    {
+      "ts": "2025-09-02T20:59:49Z",
+      "side": "BUY",
+      "size_sol": 0.968,
+      "avg_price": 0.001002,
+      "tx": "8ZApkWEh2DsvF3NgeSp65P3mgyup83FYCDHBu7xaBTQfELcKMVC8yYHqudV3XaKXDRST6ML2umHGqezfQ7ovx1de"
+    },
+    {
+      "ts": "2025-09-02T21:02:49Z",
+      "side": "SELL",
+      "size_sol": 1.06,
+      "avg_price": 0.00033,
+      "tx": "4kWVwVAppD9G3ChzNweTVZipnMUKfpvenQpoxbkR2gsWfg9omQuJEYtHFmhEUQFzYjCY5oYwsTqKKMR158pbw5jb"
+    },
+    {
+      "ts": "2025-09-02T21:06:49Z",
+      "side": "BUY",
+      "size_sol": 1.546,
+      "avg_price": 0.000957,
+      "tx": "q9nK3BcjFLpRf1Ubdp7yN6deomZeqi5fjrqQSY1igLKgfH5JHZzoG82mtDhTYx3MTMK3hbPuNmFunY52wE5ZjqaV"
+    },
+    {
+      "ts": "2025-09-02T21:09:49Z",
+      "side": "BUY",
+      "size_sol": 2.07,
+      "avg_price": 0.000525,
+      "tx": "ApzBLGsRagQ1RfroQZk4hNyrtB26cbcbh6WHtMit6d6Q3X8oCr8UmL6GYLrREveMQv5JzBPVmbTND2btWn4tYiHA"
+    },
+    {
+      "ts": "2025-09-02T21:12:49Z",
+      "side": "BUY",
+      "size_sol": 2.039,
+      "avg_price": 0.000674,
+      "tx": "insWH7vXg1hof81bTBp3SUdvE7KDBZxj1moSt4XY8QFnPHXshzBDcJNFhfYXkFVv7g4fw4c2HhgEssVCXmnWEEHG"
+    },
+    {
+      "ts": "2025-09-02T21:15:49Z",
+      "side": "BUY",
+      "size_sol": 2.807,
+      "avg_price": 0.000205,
+      "tx": "qQEH5AQvnzQ5MGx2TME8Tu4jMjBrpVA4rcaAZj6F5cw7SS6CEFow4tnJi5HXhxGzEodV4tEawfap4yrkyjH7j91b"
+    },
+    {
+      "ts": "2025-09-02T21:16:49Z",
+      "side": "BUY",
+      "size_sol": 2.795,
+      "avg_price": 0.001172,
+      "tx": "qS5Ae7urpqhQfGzEooLCnmAMG8jPhmwBvVKCW32fNipK418cD6wDgKAYs9kKoJJgXJFvDMRgNgy9dcyvbzYNoWRz"
+    },
+    {
+      "ts": "2025-09-02T21:20:49Z",
+      "side": "BUY",
+      "size_sol": 0.902,
+      "avg_price": 0.001161,
+      "tx": "rLtL6SBxCZ4EoexjXnVrvhBpM1QxqrXZ798H71Ra5uM14CaR77wJSjcwaeykCDQoEZvJGvpsidg23QnWDvJWc1Z6"
+    },
+    {
+      "ts": "2025-09-02T21:23:49Z",
+      "side": "BUY",
+      "size_sol": 2.701,
+      "avg_price": 0.001003,
+      "tx": "pgQtaziqFutec8DVd7BSR613U9zoBsL21CRk7csLFgzhStBL1FuNQPUj9Ubgh7u8nmt7PxfaLiewALHL3eS6dMvW"
+    },
+    {
+      "ts": "2025-09-02T21:25:49Z",
+      "side": "SELL",
+      "size_sol": 1.305,
+      "avg_price": 0.000906,
+      "tx": "Y71B5XERkoUQq67KKL4guEXWLdCif8xUVzeR2nXEWGEwUeSXuuNvizaesmoYeJBswi4WPz6LeAT6LVJvMaWaazaK"
+    },
+    {
+      "ts": "2025-09-02T21:28:49Z",
+      "side": "SELL",
+      "size_sol": 0.662,
+      "avg_price": 0.000694,
+      "tx": "Dqn2XW4X96E1fpYat1dr1sDKdsyLcfJDz8CFG8yQFf7s3ZoqwCMmQHbt1tH8P2yqpFCEj9hpjUzeN3ThtkvcLx2e"
+    },
+    {
+      "ts": "2025-09-02T21:33:49Z",
+      "side": "SELL",
+      "size_sol": 1.026,
+      "avg_price": 0.001066,
+      "tx": "XLhnxTgnKAfhBN1nWH7tdBUmNeAfyD627sv4nSPckqik9yh3GS8qcWfx5x8FfsNJZVhvnJ27PuWDmsgw7w5e4fQo"
+    },
+    {
+      "ts": "2025-09-02T21:34:49Z",
+      "side": "BUY",
+      "size_sol": 1.085,
+      "avg_price": 0.000592,
+      "tx": "L7NzV1YigdXNJXTBJiJ7GTLmCQzykc4CS22MEUzTnzfAeB8BPmyQ1ZSMiUDE4rhdup2SanicnahJQu2uLNbEofYu"
+    },
+    {
+      "ts": "2025-09-02T21:38:49Z",
+      "side": "BUY",
+      "size_sol": 2.065,
+      "avg_price": 0.000278,
+      "tx": "3DHJRbMf2BwC4L8k8SJPds1NWxFwmTBNr5AHHjA67h7s4kavpkGZDxRo4mKKCWYZTwqfsj7GABnDPHBU4BThmhvX"
+    },
+    {
+      "ts": "2025-09-02T21:41:49Z",
+      "side": "SELL",
+      "size_sol": 1.665,
+      "avg_price": 0.000418,
+      "tx": "FdB4ug8pkiBD3xgjK75EJmXdTw6D2grgkgnbpMG2cq2piFQLko9LyRZxof1r7CXxfpQVc8rRrx8zD4yu4MK74tr9"
+    },
+    {
+      "ts": "2025-09-02T21:44:49Z",
+      "side": "BUY",
+      "size_sol": 2.122,
+      "avg_price": 0.001143,
+      "tx": "K4Hmy56jW1a25VDuHE5G9usq1SjG5EycWzQS5snj62EaaJwGthGhgEpEuExdoyyDvkEguecK2BWLo2GKynfj5Lks"
+    }
+  ]
+}

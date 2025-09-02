@@ -1,0 +1,184 @@
+{
+  "logs": [
+    {
+      "ts": "2025-09-02T20:46:49Z",
+      "level": "TRADE",
+      "msg": "buy 1.427 SOL @ 0.00107",
+      "tx": "VebaBxU7AJpd8ihaTn1WxkVjgoKUV6hXpCuaFmSipWiuqX5iguAJrYsWiVwvSWXza6RcDQBEocqo7NQzJ5SUdD4Z"
+    },
+    {
+      "ts": "2025-09-02T20:49:49Z",
+      "level": "INFO",
+      "msg": "routing v1 fees to pool",
+      "tx": ""
+    },
+    {
+      "ts": "2025-09-02T20:50:49Z",
+      "level": "BUYBACK",
+      "msg": "executed 1.465 SOL from pool \u2192 chart",
+      "tx": "x6SLiziASHdL7KxCe3KGngajdFJYk6Vmy6hVBeUQRcEkf6JRmQSB9Ay4To9NuaNmi92KfrhzRjGfV2zHbyWnP8yd"
+    },
+    {
+      "ts": "2025-09-02T20:52:49Z",
+      "level": "BUYBACK",
+      "msg": "executed 0.585 SOL from pool \u2192 chart",
+      "tx": "bw3wUVgGmGgPC43p6QsNa1jJxFwjg8odFwigzaPYFr2NujAV7GgmVkJ8EEZ7TbBRUNrSMh5GiJy1kf9N2QbyhLs1"
+    },
+    {
+      "ts": "2025-09-02T20:54:49Z",
+      "level": "TRADE",
+      "msg": "sell 1.363 SOL @ 0.00049",
+      "tx": "afYFdQfA412dE4VkoSFADrAvRDC13YFonHaxFqt4NkZxhhYkC2yTTtJ7vbtkuaChewNE77W9ZePxvkTLzBWNygtB"
+    },
+    {
+      "ts": "2025-09-02T20:56:49Z",
+      "level": "TRADE",
+      "msg": "sell 1.031 SOL @ 0.000886",
+      "tx": "SPfvzwQWfppxp12szc2FkfC85xVYUQCsmhU3pRyw9nY6oHsyjPBqgTPcWtG49HHhp1vY4KggpEKb4uwxdRtHSNrS"
+    },
+    {
+      "ts": "2025-09-02T20:59:49Z",
+      "level": "TRADE",
+      "msg": "sell 2.531 SOL @ 0.000459",
+      "tx": "39REuALhQJETSJ5DVabiVddko3LcQXiqzDbkkUBGrFDSjUZkBZqyZcSGrMVzzgwgACLKR4oBMTUjuij3kWb4kijf"
+    },
+    {
+      "ts": "2025-09-02T21:01:49Z",
+      "level": "INFO",
+      "msg": "routing v1 fees to pool",
+      "tx": ""
+    },
+    {
+      "ts": "2025-09-02T21:03:49Z",
+      "level": "BUYBACK",
+      "msg": "executed 0.465 SOL from pool \u2192 chart",
+      "tx": "VKqmye8ZPiujELrsZmrVfmsehFodixvutCdMKZ1gzSs6kJxB5PJ3zbcsCzToAc89QyW6PaLynvjcajRjwzFyz8VV"
+    },
+    {
+      "ts": "2025-09-02T21:04:49Z",
+      "level": "TRADE",
+      "msg": "sell 1.343 SOL @ 0.000156",
+      "tx": "NuHNKnnTtsWfssYT2fKsCTo6a4rHrGnd15WbJeHfgSC8QsQkMkrLMMvw5iWW9ua89EkDL4unN3BJhNkSZ3wBWwG2"
+    },
+    {
+      "ts": "2025-09-02T21:06:49Z",
+      "level": "TRADE",
+      "msg": "sell 0.71 SOL @ 0.000319",
+      "tx": "kxRvMMJYcUXagEyvHqYgfzzppaWfDAMr7Dn7k1Fv6nWy5eE4S2fWaj5rCWueP2HxRHNsGQUai614AJ9ccT5uCF18"
+    },
+    {
+      "ts": "2025-09-02T21:08:49Z",
+      "level": "BUYBACK",
+      "msg": "executed 1.132 SOL from pool \u2192 chart",
+      "tx": "4B4xJAqEepWEdo2VAGqAwJFJQznq9mDrwyDmR1ZwCBdjUuRqZgE1qpmsjSwfCnB8q7WHjAUM31rbMN76zqkvR7aN"
+    },
+    {
+      "ts": "2025-09-02T21:10:49Z",
+      "level": "TRADE",
+      "msg": "buy 2.58 SOL @ 0.000488",
+      "tx": "FtruL2RrWZ73gEnw9Jynaar7J4QRAyvVhuFdBi848iJxLsVxHKxQLrd3v2ZAUEE1sH5FjzDzQKmwXULjQHHtqRJF"
+    },
+    {
+      "ts": "2025-09-02T21:12:49Z",
+      "level": "INFO",
+      "msg": "engine: DETECT \u2192 SIZE",
+      "tx": ""
+    },
+    {
+      "ts": "2025-09-02T21:14:49Z",
+      "level": "BUYBACK",
+      "msg": "executed 0.974 SOL from pool \u2192 chart",
+      "tx": "gRLXVoFoKohUE4eMkZzr98AcjmBYKB6ZJjLHt3G1fkRFSBSLHn9f3L2vcq3T7E3WKY5xjS1KxQXePuDk2f998QFS"
+    },
+    {
+      "ts": "2025-09-02T21:16:49Z",
+      "level": "INFO",
+      "msg": "engine: DETECT \u2192 SIZE",
+      "tx": ""
+    },
+    {
+      "ts": "2025-09-02T21:19:49Z",
+      "level": "INFO",
+      "msg": "cooldown elapsed; resuming sizing",
+      "tx": ""
+    },
+    {
+      "ts": "2025-09-02T21:21:49Z",
+      "level": "TRADE",
+      "msg": "buy 1.109 SOL @ 0.000796",
+      "tx": "KoHKvZqQtNoRrNRd1xQQ9zLwPC12Sq9JzGkUQzWfMbBqGGDgQwNYSmPz26tCAFoFULnJZWLBjKtFYapK9UuKkFSj"
+    },
+    {
+      "ts": "2025-09-02T21:23:49Z",
+      "level": "INFO",
+      "msg": "cooldown elapsed; resuming sizing",
+      "tx": ""
+    },
+    {
+      "ts": "2025-09-02T21:24:49Z",
+      "level": "BUYBACK",
+      "msg": "executed 1.871 SOL from pool \u2192 chart",
+      "tx": "tBAzusVzXPJ2P3WoL4cKcK9PEdcQQcEMXer79vJNBoVKCoBA5v3kVdPV3rx4H7oipmZDYf51FsbHwg3UDCsZ9acd"
+    },
+    {
+      "ts": "2025-09-02T21:27:49Z",
+      "level": "BUYBACK",
+      "msg": "executed 0.813 SOL from pool \u2192 chart",
+      "tx": "RYYa9ryQcA5xyYmTXLm8qmPsT4qu3KwEiYQdEkgibcaGasPcUxZ7gA7TsR7hgpyfj34nyjZDqEk2RbdwHnczUatZ"
+    },
+    {
+      "ts": "2025-09-02T21:29:49Z",
+      "level": "INFO",
+      "msg": "cooldown elapsed; resuming sizing",
+      "tx": ""
+    },
+    {
+      "ts": "2025-09-02T21:31:49Z",
+      "level": "TRADE",
+      "msg": "buy 0.662 SOL @ 0.000137",
+      "tx": "fLWLqughXW3vM4XUyG6HgQddngPAvM57pK5byLkqPACMd2KBrqbTdP1v5P1hmwUmWZRRycuBuD2dUmwsawDUeYLL"
+    },
+    {
+      "ts": "2025-09-02T21:33:49Z",
+      "level": "TRADE",
+      "msg": "buy 2.989 SOL @ 9.3e-05",
+      "tx": "yX3WgpBMwgjXUveVJYjAyXiW5ZBdQ8n9jUAujem3TGYikeH7ucNhDEFKh48iPhkNwbAifamuTVwALzrDnN2TfZ9K"
+    },
+    {
+      "ts": "2025-09-02T21:35:49Z",
+      "level": "INFO",
+      "msg": "engine: DETECT \u2192 SIZE",
+      "tx": ""
+    },
+    {
+      "ts": "2025-09-02T21:36:49Z",
+      "level": "TRADE",
+      "msg": "buy 1.377 SOL @ 0.00086",
+      "tx": "ks4SS1YJN1s4YsaqKmubGqJRvopifj7mdbyXq9sZLNa5Jfao6uLNLHLDanhVZyKXLuccjfacHGzCsfZ1B4HUUxPz"
+    },
+    {
+      "ts": "2025-09-02T21:38:49Z",
+      "level": "TRADE",
+      "msg": "sell 2.152 SOL @ 0.000113",
+      "tx": "uHiZ94CcokUrTHW6yGWWCJbSqWXo6Y7q44bf9ZAgohsZ5t2qdaoe83e6AKNDQWqkYERb6Nbrkx2K1TpZv7gprUVZ"
+    },
+    {
+      "ts": "2025-09-02T21:40:49Z",
+      "level": "INFO",
+      "msg": "cooldown elapsed; resuming sizing",
+      "tx": ""
+    },
+    {
+      "ts": "2025-09-02T21:43:49Z",
+      "level": "BUYBACK",
+      "msg": "executed 0.908 SOL from pool \u2192 chart",
+      "tx": "c4N1ceMTpuURtxgU2jEvJrC9QaVWbr2UfUERafKKrKFz8qHkZRbKQTaqVzhaRxhMXKacVUjgFCWjvWqxF1J9sDoQ"
+    },
+    {
+      "ts": "2025-09-02T21:45:49Z",
+      "level": "INFO",
+      "msg": "pool threshold reached; scheduling buyback",
+      "tx": ""
+    }
+  ]
+}

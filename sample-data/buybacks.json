@@ -1,0 +1,15 @@
+{
+  "pool_balance_sol": 23.74,
+  "recent": [
+    {
+      "ts": "2025-09-03T19:39:10Z",
+      "amount_sol": 2.1,
+      "tx": "8hsd9f8sd7f..."
+    },
+    {
+      "ts": "2025-09-03T19:32:51Z",
+      "amount_sol": 1.4,
+      "tx": "af98sd9fsd7..."
+    }
+  ]
+}
